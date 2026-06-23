@@ -1,0 +1,68 @@
+<svg viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1000" height="1000" fill="#FAF6EE"/>
+
+  <!-- Outer Circle -->
+  <circle cx="500" cy="320" r="220" fill="none" stroke="#D4A65A" stroke-width="18"/>
+
+  <!-- Family figures -->
+  <g stroke="#0F5C5C" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Father (left, darkest) -->
+    <path d="M 320 260 Q 320 220 355 220 Q 390 220 390 260 M 355 260 L 355 340 M 340 290 L 310 340 M 370 290 L 400 340"/>
+
+    <!-- Son (left-center) -->
+    <path d="M 410 290 Q 410 260 435 260 Q 460 260 460 290 M 435 290 L 435 350 M 425 310 L 405 350 M 445 310 L 465 350"/>
+
+    <!-- Daughter (right-center) -->
+    <path d="M 540 280 Q 540 250 560 250 Q 580 250 580 280 M 560 280 L 560 350 M 550 300 L 535 350 M 570 300 L 585 350"/>
+
+    <!-- Mother (right) -->
+    <path d="M 610 250 Q 610 210 645 210 Q 680 210 680 250 M 645 250 L 645 330 M 630 280 L 600 330 M 660 280 L 690 330"/>
+  </g>
+
+  <!-- Light rays around cross -->
+  <g stroke="#D4A65A" stroke-width="12" stroke-linecap="round">
+    <line x1="500" y1="400" x2="500" y2="460"/>
+    <line x1="470" y1="410" x2="435" y2="445"/>
+    <line x1="530" y1="410" x2="565" y2="445"/>
+    <line x1="450" y1="420" x2="405" y2="465"/>
+    <line x1="550" y1="420" x2="595" y2="465"/>
+  </g>
+
+  <!-- Open Book -->
+  <g fill="none" stroke="#0F5C5C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Book spine -->
+    <path d="M 500 470 L 500 580"/>
+    <!-- Left page -->
+    <path d="M 500 470 Q 420 475 380 510 L 380 580 Q 420 570 500 580"/>
+    <!-- Right page -->
+    <path d="M 500 470 Q 580 475 620 510 L 620 580 Q 580 570 500 580"/>
+    <!-- Page lines -->
+    <line x1="400" y1="500" x2="460" y2="500" stroke="#0F5C5C" stroke-width="10"/>
+    <line x1="400" y1="530" x2="460" y2="530" stroke="#0F5C5C" stroke-width="10"/>
+    <line x1="540" y1="500" x2="600" y2="500" stroke="#0F5C5C" stroke-width="10"/>
+    <line x1="540" y1="530" x2="600" y2="530" stroke="#0F5C5C" stroke-width="10"/>
+  </g>
+
+  <!-- Cross on book -->
+  <g stroke="#D4A65A" stroke-width="20" stroke-linecap="round">
+    <line x1="500" y1="430" x2="500" y2="520"/>
+    <line x1="465" y1="475" x2="535" y2="475"/>
+  </g>
+
+  <!-- Text: In Him Daily -->
+  <text x="500" y="680" font-family="Georgia, serif" font-size="140" font-weight="bold" text-anchor="middle" fill="#0F5C5C">
+    In Him
+  </text>
+  <text x="500" y="680" font-family="Georgia, serif" font-size="140" font-style="italic" text-anchor="middle" fill="#D4A65A" dx="280">
+    Daily
+  </text>
+
+  <!-- Decorative line -->
+  <line x1="350" y1="720" x2="650" y2="720" stroke="#D4A65A" stroke-width="6"/>
+
+  <!-- Tagline -->
+  <text x="500" y="800" font-family="Inter, sans-serif" font-size="48" font-weight="600" text-anchor="middle" fill="#0F5C5C" letter-spacing="8">
+    EVERY GENERATION. ONE JESUS. EVERY DAY.
+  </text>
+</svg>
